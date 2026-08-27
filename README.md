@@ -1,6 +1,8 @@
+
+
 # LEETCODE SOLUTIONS 
 
-我的**leetcode-cn**解（python3 / c++）
+我的**leetcode-cn**解（python3 / c++ / java）
 
 各大公司笔试/面试真题的收集详见[这里](./真题/)
 
@@ -23,4 +25,3 @@
 ## Acknowledgements
 
 [灵感来源](https://github.com/buaa-websec/.leetcode)
-
